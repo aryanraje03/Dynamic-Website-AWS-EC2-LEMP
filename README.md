@@ -130,7 +130,8 @@ sudo mysql
 ```
 
 ```sql
-ALTER USER 'root'@'localhost' IDENTIFIED BY 'StrongPassword123!';
+CREATE USER 'appuser'@'localhost' IDENTIFIED BY 'StrongPassword123!';
+GRANT SELECT, INSERT, UPDATE, DELETE ON FCT.* TO 'appuser'@'localhost';
 ```
 
 Created the database and table:
