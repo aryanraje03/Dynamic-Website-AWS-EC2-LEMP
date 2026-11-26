@@ -130,7 +130,7 @@ sudo mysql
 ```
 
 ```sql
-ALTER USER 'root'@'localhost' IDENTIFIED BY 'root';
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'StrongPassword123!';
 ```
 
 Created the database and table:
