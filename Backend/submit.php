@@ -23,9 +23,10 @@ if (!$conn) {
 }
  
 // Insert query
-$sql = "INSERT INTO users (name, email, website, comment, gender)
-        VALUES ('$name', '$email', '$website', '$comment', '$gender')";
-?>
+$stmt = $conn->prepare(
+"INSERT INTO users (name, email, website, comment, gender)
+        VALUES ('$name', '$email', '$website', '$comment', '$gender')"
+);
  
 <!DOCTYPE html>
 <html>
