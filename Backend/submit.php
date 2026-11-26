@@ -10,7 +10,7 @@ $gender = $_POST['gender'];
  
 // Database connection
 $servername = "localhost";
-$username = "root";
+$username = "appuser";
 $password = "root";
 $dbname = "FCT";
  
